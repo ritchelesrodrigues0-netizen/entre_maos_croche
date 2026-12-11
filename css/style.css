@@ -1243,6 +1243,9 @@ dialog.confirm h2 {
   font-size: 0.9rem;
   color: var(--coffee-soft);
 }
+.order__hint:empty {
+  display: none;
+}
 
 /* ---------- Efeito suave nos cartões do catálogo ---------- */
 .card__media {

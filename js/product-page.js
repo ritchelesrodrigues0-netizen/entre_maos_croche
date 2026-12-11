@@ -124,12 +124,12 @@ async function load() {
        <p style="margin-top:1rem">Esta peça já encontrou um lar. <a href="catalogo.html">Veja outras peças</a> ou fale conosco no
        <a href="${esc(config.instagramUrl)}" target="_blank" rel="noopener noreferrer">Instagram</a> para saber de novas versões.</p>`
         : `<a class="btn" id="order-btn" href="${esc(dmLink)}" target="_blank" rel="noopener noreferrer">${cta}</a>
-       <p class="order__hint" id="order-hint" role="status">Ao tocar, abrimos a conversa no Instagram e copiamos uma mensagem pronta: é só colar e enviar.</p>
+       <p class="order__hint" id="order-hint" role="status"></p>
        ${product.instagram_url ? `<p class="order__hint"><a href="${esc(product.instagram_url)}" target="_blank" rel="noopener noreferrer">Ver esta peça no Instagram</a></p>` : ''}`
 
   root.innerHTML = `
     <div class="container">
-      <nav class="breadcrumb" aria-label="Você está em"><a href="catalogo.html">← Voltar ao catálogo</a></nav>
+      <nav class="breadcrumb" aria-label="Você está em"><a href="catalogo.html" class="btn btn--ghost btn--small">← Voltar ao catálogo</a></nav>
       <article class="detail">
         <div class="gallery">
           <div class="gallery__main" id="gallery-main">
